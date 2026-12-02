@@ -33,3 +33,5 @@ svg text{font:600 13px system-ui,sans-serif}
 .nd rect{fill:hsl(var(--h) 65% var(--fl));stroke:hsl(var(--h) 55% var(--sl));stroke-width:1.5}.nd text{fill:hsl(var(--h) 40% var(--tl))}
 .nd.r rect{fill:var(--ink);stroke:var(--ink)}.nd.r text{fill:var(--bg)}
 .ed{fill:none;stroke:var(--line);stroke-width:2}
+.logo{display:inline-flex;align-items:center;gap:8px}.logo img{border-radius:7px}
+.badge{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:999px;background:var(--accent);color:var(--on);font-size:12px;font-weight:700;vertical-align:middle}.per{font-size:15px;font-weight:600;color:var(--muted)}
